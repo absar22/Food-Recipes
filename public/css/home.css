@@ -1,0 +1,66 @@
+/* Base styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    background: #fff;
+    padding: 3rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Header */
+header h1 {
+    color: #ff6347;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.auth-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.auth-buttons .btn {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.auth-buttons .login {
+    background: #ff6347;
+    color: white;
+}
+
+.auth-buttons .login:hover {
+    background: #e5533d;
+}
+
+.auth-buttons .signup {
+    background: #fff;
+    color: #ff6347;
+    border: 2px solid #ff6347;
+}
+
+.auth-buttons .signup:hover {
+    background: #ff6347;
+    color: white;
+}
