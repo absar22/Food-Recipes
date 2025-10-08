@@ -6,14 +6,11 @@ const { ensureAuth } = require('../middleware/auth');
 
 // Public recipes
 router.get('/', recipeController.getAllRecipes);
-
 // Dashboard - user’s own recipes
 router.get('/dashboard', ensureAuth, recipeController.getMyRecipes);
-
 // Add recipe
 router.get('/add', ensureAuth, recipeController.getAddRecipe);
 router.post('/add', ensureAuth, recipeController.postAddRecipe);
-
 // Edit recipe
 router.get('/edit/:id', ensureAuth, recipeController.getEditRecipe);
 router.post('/edit/:id', ensureAuth, recipeController.updateRecipe);
