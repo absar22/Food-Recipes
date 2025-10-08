@@ -147,8 +147,8 @@ This project is licensed under the MIT License
 
 **Absar Ahmad**
 
-- GitHub: [@your-username](https://github.com/absar22)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/absar22/)
+- GitHub: [absar22](https://github.com/absar22)
+- LinkedIn: [absar22](https://www.linkedin.com/in/absar22/)
 
 ---
 
@@ -161,5 +161,5 @@ This project is licensed under the MIT License
 ---
 
 <div align="center">
-  Made with Absar who loves to eat
+  Made by Absar who loves to eat
 </div>
