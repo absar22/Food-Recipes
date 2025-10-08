@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Recipe - Food Recipe Manager</title>
+  <link rel="stylesheet" href="/css/add.css">
+</head>
+<body>
+  <header class="add-header">
+    <h1>➕ Add a New Recipe</h1>
+    <nav>
+      <a href="/dashboard" class="btn">🏠 Dashboard</a>
+      <a href="/recipes" class="btn">🌍 Public Recipes</a>
+      <a href="/logout" class="btn logout">🚪 Logout</a>
+    </nav>
+  </header>
+
+  <main class="add-main">
+    <form action="/recipes/add" method="POST" class="add-form">
+      <div class="form-group">
+        <label for="title">Recipe Title</label>
+        <input type="text" id="title" name="title" placeholder="Enter recipe title" required>
+      </div>
+
+      <div class="form-group">
+        <label for="ingredients">Ingredients (comma separated)</label>
+        <textarea id="ingredients" name="ingredients" placeholder="e.g. sugar, milk, eggs" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="instructions">Instructions</label>
+        <textarea id="instructions" name="instructions" placeholder="Step-by-step cooking instructions" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="cookingTime">Cooking Time (in minutes)</label>
+        <input type="number" id="cookingTime" name="cookingTime" placeholder="e.g. 30" required>
+      </div>
+
+      <div class="form-group">
+        <label for="category">Category</label>
+        <input type="text" id="category" name="category" placeholder="e.g. Dessert, Breakfast, Dinner">
+      </div>
+
+      <div class="form-group">
+        <label for="image">Image URL</label>
+        <input type="url" id="image" name="image" placeholder="Enter an image URL">
+      </div>
+
+      <div class="form-group">
+        <label>
+          <input type="checkbox" name="isPublic" value="true">
+          Make this recipe public
+        </label>
+      </div>
+
+      <button type="submit" class="btn submit">Add Recipe</button>
+    </form>
+  </main>
+</body>
+</html>

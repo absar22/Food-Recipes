@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= recipe.title %> - Food Recipe Manager</title>
+  <link rel="stylesheet" href="/css/view.css">
+</head>
+<body>
+  <header class="view-header">
+    <h1><%= recipe.title %></h1>
+    <nav>
+      <% if (user) { %>
+        <a href="/dashboard" class="btn">🏠 Dashboard</a>
+        <a href="/recipes" class="btn">🌍 Public Recipes</a>
+        <a href="/logout" class="btn logout">🚪 Logout</a>
+      <% } else { %>
+        <a href="/" class="btn">🏠 Home</a>
+        <a href="/login" class="btn">🔑 Login</a>
+        <a href="/signup" class="btn">📝 Sign Up</a>
+      <% } %>
+    </nav>
+  </header>
+
+  <main class="view-main">
+    <div class="recipe-details">
+      <img src="<%= recipe.image || '/images/default-food.jpg' %>" alt="<%= recipe.title %>">
+
+      <div class="info">
+        <p><strong>Category:</strong> <%= recipe.category || 'Uncategorized' %></p>
+        <p><strong>Cooking Time:</strong> <%= recipe.cookingTime %> mins</p>
+        <p><strong>Author:</strong> <%= recipe.author?.username || 'Unknown' %></p>
+
+        <h3>Ingredients:</h3>
+        <ul>
+          <% recipe.ingredients.forEach(ingredient => { %>
+            <li><%= ingredient %></li>
+          <% }) %>
+        </ul>
+
+        <h3>Instructions:</h3>
+        <p><%= recipe.instructions %></p>
+      </div>
+    </div>
+
+    <% if (user && user._id.toString() === recipe.author?._id.toString()) { %>
+      <div class="owner-actions">
+        <a href="/recipes/edit/<%= recipe._id %>" class="btn edit">✏️ Edit Recipe</a>
+        <form action="/recipes/delete/<%= recipe._id %>" method="POST" style="display:inline;">
+          <button type="submit" class="btn delete">🗑️ Delete Recipe</button>
+        </form>
+      </div>
+    <% } %>
+  </main>
+</body>
+</html>

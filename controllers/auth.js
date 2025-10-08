@@ -65,7 +65,7 @@ exports.getLogin = (req, res) => {
 //  Handle Login
 exports.postLogin = (req, res, next) => {
   passport.authenticate('local', {
-    successRedirect: '/dashboard',
+    successRedirect: '/recipes/dashboard',
     failureRedirect: '/login',
     failureFlash: true,
   })(req, res, next);

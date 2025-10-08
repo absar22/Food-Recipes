@@ -17,6 +17,9 @@ require('./config/passport')(passport);
 
 // Routes
 const mainRoutes = require('./routes/mainRoutes');
+const recipeRoutes = require('./routes/recipeRoutes');
+
+
 
 
 // Connect to MongoDB
@@ -57,6 +60,7 @@ app.use((req, res, next) => {
 
 // Routes
 app.use('/', mainRoutes);   // home 
+app.use('/recipes', recipeRoutes);
 
 
 // Start server

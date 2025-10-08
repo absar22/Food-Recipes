@@ -1,0 +1,86 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.add-header {
+  background: #ff914d;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.add-header nav .btn {
+  background: white;
+  color: #ff914d;
+  padding: 0.5rem 1rem;
+  margin: 0 5px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.add-header .logout {
+  background: #ff5a5f;
+  color: white;
+}
+
+.add-main {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.add-form .form-group {
+  margin-bottom: 1.2rem;
+  text-align: left;
+}
+
+.add-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.add-form input,
+.add-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.add-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.add-form input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+.btn.submit {
+  display: inline-block;
+  background: #ff914d;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn.submit:hover {
+  background: #ff7a1f;
+}
